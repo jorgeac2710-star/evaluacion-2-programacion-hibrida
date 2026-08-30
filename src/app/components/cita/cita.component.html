@@ -1,0 +1,27 @@
+<ion-card>
+
+  <ion-card-content>
+
+    <p class="frase">
+      {{ cita.frase }}
+    </p>
+
+    <p class="autor">
+      {{ cita.autor }}
+    </p>
+
+    @if (mostrarEliminar) {
+      <ion-button
+        fill="clear"
+        color="danger"
+        size="small"
+        (click)="eliminar()">
+
+        Eliminar
+
+      </ion-button>
+    }
+
+  </ion-card-content>
+
+</ion-card>

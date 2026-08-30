@@ -1,0 +1,51 @@
+ion-card {
+  margin: 0;
+  padding: 0;
+
+  box-shadow: none;
+  border-radius: 2px;
+
+  background: #f3f3f3;
+}
+
+ion-card-header {
+  padding: 12px 12px 5px 12px;
+}
+
+ion-card-title {
+  font-size: 16px;
+  font-weight: 500;
+
+  color: #222222;
+}
+
+ion-card-content {
+  padding: 5px 10px 12px 10px;
+}
+
+ion-item {
+  --background: transparent;
+  --color: #222222;
+
+  font-size: 13px;
+}
+
+ion-input,
+ion-textarea {
+  font-size: 13px;
+}
+
+.mensaje-error {
+  color: #d32f2f;
+  font-size: 11px;
+
+  margin: 4px 10px 8px 15px;
+}
+
+ion-button {
+  margin-top: 10px;
+
+  font-size: 11px;
+
+  height: 32px;
+}

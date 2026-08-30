@@ -1,0 +1,50 @@
+<ion-header>
+  <ion-toolbar>
+
+    <div class="barra-contenido">
+
+      <ion-button
+        fill="clear"
+        size="small"
+        (click)="volver()">
+        ←
+      </ion-button>
+
+      <div class="titulo">
+        Gestión de citas
+      </div>
+
+      <div class="espacio"></div>
+
+    </div>
+
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+
+  <div class="contenedor">
+
+    <app-cita-form
+      (nuevaCita)="agregarCita($event)">
+    </app-cita-form>
+
+    <h2>Citas registradas</h2>
+
+    <div class="lista-citas">
+
+      @for (cita of citas; track cita.id) {
+
+        <app-cita
+          [cita]="cita"
+          [mostrarEliminar]="true"
+          (solicitarEliminar)="eliminarCita($event)">
+        </app-cita>
+
+      }
+
+    </div>
+
+  </div>
+
+</ion-content>

@@ -1,0 +1,59 @@
+<ion-header>
+  <ion-toolbar>
+
+    <div class="barra-contenido">
+
+      <div class="titulo">
+        Citas
+      </div>
+
+      <div class="acciones">
+
+        <ion-button
+          fill="clear"
+          size="small"
+          (click)="irGestion()">
+          Gestionar
+        </ion-button>
+
+        <ion-button
+          fill="clear"
+          size="small"
+          (click)="irConfiguracion()">
+          ⚙
+        </ion-button>
+
+      </div>
+
+    </div>
+
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+
+  <div class="contenedor-inicio">
+
+    @if (citaAleatoria) {
+
+      <div class="cita-principal">
+
+        <app-cita
+          [cita]="citaAleatoria"
+          [mostrarEliminar]="permitirEliminar"
+          (solicitarEliminar)="eliminarCita($event)">
+        </app-cita>
+
+      </div>
+
+    } @else {
+
+      <p class="sin-citas">
+        No existen citas registradas.
+      </p>
+
+    }
+
+  </div>
+
+</ion-content>

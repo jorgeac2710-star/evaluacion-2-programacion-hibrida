@@ -1,0 +1,41 @@
+ion-card {
+  width: 100%;
+  margin: 0;
+
+  box-shadow: none;
+  border-radius: 0;
+
+  background: #eeeeee;
+}
+
+ion-card-content {
+  padding: 15px 12px;
+}
+
+.frase {
+  font-size: 16px;
+  color: #4285f4;
+
+  margin: 0 0 10px 0;
+
+  line-height: 1.25;
+}
+
+.autor {
+  text-align: right;
+
+  font-size: 11px;
+  color: #333333;
+
+  margin: 0;
+}
+
+ion-button {
+  display: block;
+
+  margin: 5px 0 0 auto;
+
+  font-size: 11px;
+  --padding-start: 5px;
+  --padding-end: 5px;
+}

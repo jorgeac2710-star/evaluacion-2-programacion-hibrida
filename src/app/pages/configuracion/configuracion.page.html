@@ -1,0 +1,43 @@
+<ion-header>
+  <ion-toolbar>
+
+    <div class="barra-contenido">
+
+      <ion-button
+        fill="clear"
+        size="small"
+        (click)="volver()">
+        ←
+      </ion-button>
+
+      <div class="titulo">
+        Configuraciones
+      </div>
+
+      <div class="espacio"></div>
+
+    </div>
+
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+
+  <div class="contenedor">
+
+    <div class="opcion-configuracion">
+
+      <div class="texto-opcion">
+        ¿Desea poder borrar citas en el inicio?
+      </div>
+
+      <ion-toggle
+        [checked]="permitirEliminar"
+        (ionChange)="cambiarConfiguracion($event.detail.checked)">
+      </ion-toggle>
+
+    </div>
+
+  </div>
+
+</ion-content>
